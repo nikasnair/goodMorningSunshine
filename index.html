@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff0c9">
+  <title>Good morning, cheekkutoooo! ☀️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sun-glow" aria-hidden="true"></div>
+  <div class="sun" aria-hidden="true">☀</div>
+  <div class="cloud cloud-one" aria-hidden="true">☁</div>
+  <div class="cloud cloud-two" aria-hidden="true">☁</div>
+  <div class="sparkle sparkle-one" aria-hidden="true">✦</div>
+  <div class="sparkle sparkle-two" aria-hidden="true">✧</div>
+
+  <main class="page">
+    <section class="hero card">
+      <p class="eyebrow">a brand-new day, wrapped in a little love</p>
+      <div class="sunflower" aria-hidden="true">🌼</div>
+      <h1>Good morning,<br><span>cheekkutoooo!</span></h1>
+      <p class="intro">
+        May your morning be as warm as sunshine, your coffee as sweet as you,
+        and your day full of tiny little reasons to smile.
+      </p>
+      <p class="extra-love">A big hug, a forehead kiss, and a pocketful of sunshine just for you. ☀️🤍</p>
+
+      <div class="actions">
+        <button id="kissButton" class="primary">Tap for kisses 💋</button>
+        <button id="musicButton" class="secondary" aria-pressed="false">Play a little sunshine tune ♫</button>
+      </div>
+      <p class="hint" id="musicHint">The tune starts only when you press play.</p>
+    </section>
+
+    <section class="card letter-section">
+      <p class="section-kicker">✉ a note, just for you</p>
+      <h2>A tiny love letter</h2>
+      <p class="section-intro">A few words for the person who deserves a lovely morning.</p>
+      <button id="letterButton" class="secondary">Open your letter 💌</button>
+      <article id="letter" class="letter" hidden>
+        <p>Hey, cheekkutoooo,</p>
+        <p>I hope today is gentle with you. I hope something unexpectedly lovely
+          happens, that you laugh a little louder, and that you remember how
+          special you are.</p>
+        <p>Even on the busiest days, don't forget to pause, breathe, and take
+          care of that precious smile.</p>
+        <p class="signoff">Sending sunshine, hugs &amp; endless kisses,<br>your little sunshine ☀️</p>
+      </article>
+    </section>
+
+    <section class="card memories">
+      <p class="section-kicker">♡ little moments, big smiles</p>
+      <h2>A little photo corner</h2>
+      <p class="section-intro">Add your favourite pictures here. These are just placeholders for now.</p>
+      <div class="photo-grid">
+        <figure>
+          <img src="photo1.jpg" alt="Your first favourite memory" onerror="this.style.display='none'; this.nextElementSibling.hidden=false">
+         
+          <figcaption>Chaya kudichoooo</figcaption>
+        </figure>
+        <figure>
+          <img src="photo2.jpg" alt="Your second favourite memory" onerror="this.style.display='none'; this.nextElementSibling.hidden=false">
+          
+          <figcaption>Ullivada kayichhoo</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="card surprise">
+      <p class="section-kicker">☀ one last little thing</p>
+      <h2>Before you go...</h2>
+      <p class="section-intro">There's one more thing waiting for you.</p>
+      <button id="surpriseButton" class="primary">Open your surprise ✨</button>
+      <div id="surpriseMessage" class="surprise-message" hidden>
+        <div class="big-heart">🤍</div>
+        <p>In a world full of ordinary mornings, I hope you never forget that you make someone's world a little brighter.</p>
+        <strong>Have the loveliest day, cheekkutoooo! 😘</strong>
+      </div>
+    </section>
+    <footer>made with sunshine, smiles &amp; a whole lot of love ♡</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
